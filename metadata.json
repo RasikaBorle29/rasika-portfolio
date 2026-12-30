@@ -1,0 +1,6 @@
+{
+  "name": "portfolio",
+  "description": "Interactive 3D editorial portfolio of Rasika Yadav Borle, BCA student, aspiring UI/UX Designer and Creative Visual Designer from Pimpri-Chinchwad, Maharashtra, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
